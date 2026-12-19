@@ -1,0 +1,35 @@
+{
+  "_note": "Default captions and scene timing for the four animated value stories. Editable per value in the CMS (Values & chapters → Animated story). Scene keys map to built-in illustrated scenes. English lines and any wording here need campaign editorial review.",
+  "midnimo": [
+    { "key": "s1", "duration": 5, "caption": { "so": "Waxaan ka nimid meelo kala duwan.", "en": "We come from different places." } },
+    { "key": "s2", "duration": 5, "caption": { "so": "Waxaan leenahay riyooyin iyo himilooyin kala duwan.", "en": "We have different dreams and ambitions." } },
+    { "key": "s3", "duration": 7, "caption": { "so": "Marka aan is garab istaagno, waan wada horumarnaa.", "en": "When we stand together, we progress together." } },
+    { "key": "s4", "duration": 7, "caption": { "so": "Midnimadu waxay dhistaa bulsho arday oo isku xiran.", "en": "Unity builds a connected student community." } },
+    { "key": "s5", "duration": 6, "caption": { "so": "Hal Cod. Hal Bulsho. Hal Mustaqbal.", "en": "One Voice. One Community. One Future." } },
+    { "key": "finale", "duration": 2.5, "caption": { "so": "", "en": "" } }
+  ],
+  "horumar": [
+    { "key": "s1", "duration": 5, "caption": { "so": "Riyo kasta waxay leedahay bilow.", "en": "Every dream has a beginning." } },
+    { "key": "s2", "duration": 6, "caption": { "so": "Aqoontu waa furaha horumarka.", "en": "Knowledge is the key to progress." } },
+    { "key": "s3", "duration": 7, "caption": { "so": "Xirfaduhu waxay inoo abuuraan fursado cusub.", "en": "Skills create new opportunities for us." } },
+    { "key": "s4", "duration": 8, "caption": { "so": "Fursad kasta waxay inoo dhoweynaysaa himiladeenna.", "en": "Every opportunity brings us closer to our goals." } },
+    { "key": "s5", "duration": 6, "caption": { "so": "Mustaqbalkeenna aynu wada dhisno.", "en": "Let us build our future together." } },
+    { "key": "finale", "duration": 2.5, "caption": { "so": "", "en": "" } }
+  ],
+  "hoggaan": [
+    { "key": "s1", "duration": 5, "caption": { "so": "Arday kasta wuxuu leeyahay cod.", "en": "Every student has a voice." } },
+    { "key": "s2", "duration": 6, "caption": { "so": "Hoggaanka wanaagsan wuxuu ka bilaabmaa dhegeysi.", "en": "Good leadership starts with listening." } },
+    { "key": "s3", "duration": 7, "caption": { "so": "Fikradaha ardaydu waxay hagaan go'aannada.", "en": "Students' ideas guide the decisions." } },
+    { "key": "s4", "duration": 7, "caption": { "so": "Masuuliyad iyo wadajir ayaa horseeda waxqabad.", "en": "Responsibility and togetherness lead to action." } },
+    { "key": "s5", "duration": 5, "caption": { "so": "Hoggaan ardayda u adeega.", "en": "Leadership that serves students." } },
+    { "key": "finale", "duration": 2.5, "caption": { "so": "", "en": "" } }
+  ],
+  "cadaalad": [
+    { "key": "s1", "duration": 5, "caption": { "so": "Arday kastaa wuxuu leeyahay xuquuq.", "en": "Every student has rights." } },
+    { "key": "s2", "duration": 6, "caption": { "so": "Fursaduhu waa inay gaaraan arday kasta.", "en": "Opportunities must reach every student." } },
+    { "key": "s3", "duration": 7, "caption": { "so": "Cod kasta wuxuu mudan yahay in la maqlo.", "en": "Every voice deserves to be heard." } },
+    { "key": "s4", "duration": 7, "caption": { "so": "Cadaaladdu waxay dhistaa kalsooni.", "en": "Fairness builds trust." } },
+    { "key": "s5", "duration": 5, "caption": { "so": "Arday Kasta. Xuquuq Siman.", "en": "Every Student. Equal Rights." } },
+    { "key": "finale", "duration": 2.5, "caption": { "so": "", "en": "" } }
+  ]
+}

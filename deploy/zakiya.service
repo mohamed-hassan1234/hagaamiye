@@ -1,0 +1,26 @@
+# /etc/systemd/system/zakiya.service
+#   systemctl daemon-reload && systemctl enable --now zakiya
+#   journalctl -u zakiya -f
+[Unit]
+Description=Zakiya campaign site (Node/Express)
+After=network.target mongod.service
+Wants=mongod.service
+
+[Service]
+Type=simple
+User=zakiya
+Group=zakiya
+WorkingDirectory=/srv/zakiya/server
+EnvironmentFile=/srv/zakiya/server/.env
+ExecStart=/usr/bin/node dist/index.js
+Restart=on-failure
+RestartSec=5
+# Hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/srv/zakiya/server/storage
+
+[Install]
+WantedBy=multi-user.target
